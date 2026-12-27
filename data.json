@@ -1174,6 +1174,19 @@
       ],
       "min_verified_signals": 3,
       "max_signal_age_days": 365,
+      "current_answer": "ATL retains the global #1 seat ranking in 2026 (63.0M scheduled seats) after handling 106.3M passengers in 2025, and ATLNext is delivering live-hub upgrades—overnight modular Concourse D widening, 20%-higher-capacity Innovia 300R Plane Trains, and AA+-rated Series 2026 bonds plus a $100M FAA grant—without shutting active gates. Even so, flat YoY seat growth and losing the aircraft-movements crown to Chicago O'Hare show ATL's lead over expanding Gulf and Asian hubs is narrowing.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261202-oag-busiest-2026-63m-seats",
+        "sig-20260501-concourse-d-modular",
+        "sig-20260608-plane-train-300r",
+        "sig-20260728-kbra-aa-plus-series2026-bonds"
+      ],
+      "flip_conditions": [
+        "Overnight modular Concourse D construction encounters structural or utility delays that force extended gate closures during peak summer banks.",
+        "Dubai (DXB) rebounds above 100 million passengers after airspace normalization while ATL's flat domestic schedule stalls below 107 million."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -1186,6 +1199,18 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "Highly vulnerable—two 2026 shocks proved federal infrastructure is ATL's sharpest operational fragility: a nationwide FAA ATC communications outage triggered an instant ATL departure ground stop on 13 November, and partial-shutdown TSA callouts exceeding 40% combined with weather to cause two-hour queues, 1,046 delays, and 357 cancellations in March. In response, the Atlanta City Council voted unanimously to study privatizing TSA screening, though ATC communications remain strictly federal.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261113-faa-ground-stop",
+        "sig-20260518-city-council-tsa-privatization",
+        "sig-20260316-tsa-weather-shortages"
+      ],
+      "flip_conditions": [
+        "Atlanta adopts a TSA Screening Partnership Program contractor model that insulates checkpoints from federal shutdown absenteeism.",
+        "The FAA completes redundant national ATC communications upgrades that prevent single-point nationwide ground stops."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -1198,6 +1223,19 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "Delta's 24% 2026 EPS cut after a 62% fuel-cost surge to $4.1 billion has already tightened network discipline—cutting Atlanta nonstops to Vancouver and Kingstown while regional security risks delayed Atlanta–Riyadh to March 2027 and paused Tel Aviv through December. At the same time, Delta's $12M bid for defunct Spirit Airlines' C4/C6 gates deepens fortress-hub concentration, giving Delta stronger leverage to push back on airport rate-base increases.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261009-delta-q3-fuel",
+        "sig-20261125-delta-route-cuts",
+        "sig-20261012-delta-riyadh-delayed-2027",
+        "sig-20260702-delta-spirit-gates-bid"
+      ],
+      "flip_conditions": [
+        "Jet fuel prices retreat and Delta launches Atlanta–Riyadh on schedule in March 2027 alongside resumed long-haul expansion.",
+        "Persistent fuel inflation triggers broader Delta domestic frequency trims at ATL or stalls airline sign-off on next-phase ATLNext rate-base recovery."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -1210,6 +1248,19 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "Early signs are positive for normal-staffing peaks: CLEAR's live TSA biometric eGates, the reopened 7-level South Parking Deck with smart guidance (plus ~5,000 Phase 2 spaces), and higher-capacity Innovia 300R Plane Trains are built to absorb 4M+ Thanksgiving (364,000+ peak day) and 5.6M Christmas/New Year's waves. However, biometric eGates only cover enrolled travellers and cannot by themselves offset severe TSA staffing shortfalls during federal shutdowns.",
+      "confidence": "medium",
+      "supporting_signal_ids": [
+        "sig-20261118-thanksgiving-4m",
+        "sig-20261219-christmas-5-6m-passengers",
+        "sig-20260615-clear-tsa-egates-world-cup",
+        "sig-20260612-south-parking-deck"
+      ],
+      "flip_conditions": [
+        "Checkpoint wait times stay under 30 minutes across the 5.6M Christmas/New Year's wave and TSA expands biometric eGates beyond CLEAR enrollees.",
+        "Peak holiday queues again exceed 90 minutes despite eGates and smart parking, exposing screening lane capacity as the remaining bottleneck."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -1222,176 +1273,163 @@
       ],
       "min_verified_signals": 1,
       "max_signal_age_days": 365,
+      "current_answer": "Voluntary partnerships are building commercial plumbing—Delta signed a five-year Shell Aviation SAF blending and logistics agreement through 2030, saved 79 million gallons of jet fuel in 2026, and launched the Georgia SAF Coalition for regional forestry feedstocks. Without a federal mandate or passenger levy, however, near-term decarbonization at ATL leans heavily on fuel-efficiency gains rather than large-scale physical SAF uplift.",
+      "confidence": "medium",
+      "supporting_signal_ids": [
+        "sig-20261216-delta-sustainability-79m-gal",
+        "sig-20261005-delta-shell-saf"
+      ],
+      "flip_conditions": [
+        "Georgia SAF Coalition secures final investment decisions on commercial forestry-to-SAF production plants supplying ATL pipeline blends.",
+        "US federal SAF tax credits expire or weaken without replacement, stalling voluntary airline-supplier offtake volumes beyond pilot scale."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     }
   ],
   "measures": [
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Passengers at ATL per year",
-      "value": 110.5,
+      "metric": "atlnext_capex",
+      "label": "ATLNext capital program",
+      "group": "2026 capacity and capital milestones",
+      "value": 11.6,
       "status": "actual",
-      "unit": "million",
+      "unit": "billion USD",
+      "node_id": "plan-atlnext",
+      "as_of": "2026-05-01",
+      "source": "https://informedinfrastructure.com/post/expanding-concourse-d-at-hartsfield-jackson-atlanta-international-airport-a-blend-of-modular-and-traditional-construction-leads-to-an-ambitious-renovation",
+      "visibility": "public"
+    },
+    {
+      "metric": "faa_grant_2026",
+      "label": "2026 FAA AIG grant",
+      "group": "2026 capacity and capital milestones",
+      "value": 100,
+      "status": "actual",
+      "unit": "million USD",
+      "node_id": "dept-finance",
+      "as_of": "2026-09-01",
+      "source": "https://www.faa.gov/newsroom/trumps-transportation-secretary-sean-p-duffy-invests-481-million-ahead-labor-day-weekend",
+      "visibility": "public"
+    },
+    {
+      "metric": "scheduled_seats_2026",
+      "label": "Scheduled seats (OAG)",
+      "group": "2026 capacity and capital milestones",
+      "value": 63,
+      "status": "actual",
+      "unit": "million seats",
       "node_id": "atl",
-      "as_of": "2019-12-31",
-      "source": "https://aci.aero/2026/07/15/worlds-busiest-airports-atlanta-holds-asia-climbs-strong-demand-while-asia-pacific-growth-reshape-the-rankings/",
+      "as_of": "2026-12-02",
+      "source": "https://www.oag.com/blog/busiest-airports-2026-atlanta-pulls-clear",
       "visibility": "public"
     },
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Passengers at ATL per year",
-      "value": 42.9,
+      "metric": "cargo",
+      "label": "Air cargo",
+      "group": "Air cargo at ATL per year",
+      "value": 563.1,
       "status": "actual",
-      "unit": "million",
-      "node_id": "atl",
-      "as_of": "2020-12-31",
-      "source": "https://www.atl.com/about-atl/atl-factsheet/",
+      "unit": "thousand tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2010-12-31",
+      "source": "https://www.atl.com/business-information/statistics/",
       "visibility": "public"
     },
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Passengers at ATL per year",
-      "value": 75.7,
+      "metric": "cargo",
+      "label": "Air cargo",
+      "group": "Air cargo at ATL per year",
+      "value": 659.1,
       "status": "actual",
-      "unit": "million",
-      "node_id": "atl",
-      "as_of": "2021-12-31",
-      "source": "https://www.atl.com/about-atl/atl-factsheet/",
+      "unit": "thousand tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2011-12-31",
+      "source": "https://www.atl.com/business-information/statistics/",
       "visibility": "public"
     },
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Passengers at ATL per year",
-      "value": 93.7,
+      "metric": "cargo",
+      "label": "Air cargo",
+      "group": "Air cargo at ATL per year",
+      "value": 684.6,
       "status": "actual",
-      "unit": "million",
-      "node_id": "atl",
-      "as_of": "2022-12-31",
-      "source": "https://www.atl.com/about-atl/atl-factsheet/",
+      "unit": "thousand tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2012-12-31",
+      "source": "https://www.atl.com/business-information/statistics/",
       "visibility": "public"
     },
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Passengers at ATL per year",
-      "value": 104.7,
+      "metric": "cargo",
+      "label": "Air cargo",
+      "group": "Air cargo at ATL per year",
+      "value": 616.4,
       "status": "actual",
-      "unit": "million",
-      "node_id": "atl",
-      "as_of": "2023-12-31",
-      "source": "https://www.atl.com/about-atl/atl-factsheet/",
+      "unit": "thousand tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2013-12-31",
+      "source": "https://www.atl.com/business-information/statistics/",
       "visibility": "public"
     },
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Passengers at ATL per year",
-      "value": 108.1,
+      "metric": "cargo",
+      "label": "Air cargo",
+      "group": "Air cargo at ATL per year",
+      "value": 601.3,
       "status": "actual",
-      "unit": "million",
-      "node_id": "atl",
-      "as_of": "2024-12-31",
-      "source": "https://aci.aero/2026/07/15/worlds-busiest-airports-atlanta-holds-asia-climbs-strong-demand-while-asia-pacific-growth-reshape-the-rankings/",
+      "unit": "thousand tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2014-12-31",
+      "source": "https://www.atl.com/business-information/statistics/",
       "visibility": "public"
     },
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Passengers at ATL per year",
-      "value": 106.3,
+      "metric": "cargo",
+      "label": "Air cargo",
+      "group": "Air cargo at ATL per year",
+      "value": 626.2,
       "status": "actual",
-      "unit": "million",
-      "node_id": "atl",
-      "as_of": "2025-12-31",
-      "source": "https://aci.aero/2026/07/15/worlds-busiest-airports-atlanta-holds-asia-climbs-strong-demand-while-asia-pacific-growth-reshape-the-rankings/",
+      "unit": "thousand tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2015-12-31",
+      "source": "https://www.atl.com/business-information/statistics/",
       "visibility": "public"
     },
     {
-      "metric": "movements",
-      "label": "Aircraft operations",
-      "group": "Aircraft operations at ATL per year",
-      "value": 904301,
+      "metric": "cargo",
+      "label": "Air cargo",
+      "group": "Air cargo at ATL per year",
+      "value": 648.6,
       "status": "actual",
-      "unit": "operations",
-      "node_id": "runways",
-      "as_of": "2019-12-31",
-      "source": "https://www.atl.com/about-atl/atl-factsheet/",
+      "unit": "thousand tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2016-12-31",
+      "source": "https://www.atl.com/business-information/statistics/",
       "visibility": "public"
     },
     {
-      "metric": "movements",
-      "label": "Aircraft operations",
-      "group": "Aircraft operations at ATL per year",
-      "value": 548016,
+      "metric": "cargo",
+      "label": "Air cargo",
+      "group": "Air cargo at ATL per year",
+      "value": 685.3,
       "status": "actual",
-      "unit": "operations",
-      "node_id": "runways",
-      "as_of": "2020-12-31",
-      "source": "https://www.atl.com/about-atl/atl-factsheet/",
+      "unit": "thousand tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2017-12-31",
+      "source": "https://www.atl.com/business-information/statistics/",
       "visibility": "public"
     },
     {
-      "metric": "movements",
-      "label": "Aircraft operations",
-      "group": "Aircraft operations at ATL per year",
-      "value": 707661,
+      "metric": "cargo",
+      "label": "Air cargo",
+      "group": "Air cargo at ATL per year",
+      "value": 693.8,
       "status": "actual",
-      "unit": "operations",
-      "node_id": "runways",
-      "as_of": "2021-12-31",
-      "source": "https://www.atl.com/about-atl/atl-factsheet/",
-      "visibility": "public"
-    },
-    {
-      "metric": "movements",
-      "label": "Aircraft operations",
-      "group": "Aircraft operations at ATL per year",
-      "value": 724145,
-      "status": "actual",
-      "unit": "operations",
-      "node_id": "runways",
-      "as_of": "2022-12-31",
-      "source": "https://www.atl.com/about-atl/atl-factsheet/",
-      "visibility": "public"
-    },
-    {
-      "metric": "movements",
-      "label": "Aircraft operations",
-      "group": "Aircraft operations at ATL per year",
-      "value": 775818,
-      "status": "actual",
-      "unit": "operations",
-      "node_id": "runways",
-      "as_of": "2023-12-31",
-      "source": "https://www.atl.com/about-atl/atl-factsheet/",
-      "visibility": "public"
-    },
-    {
-      "metric": "movements",
-      "label": "Aircraft operations",
-      "group": "Aircraft operations at ATL per year",
-      "value": 796224,
-      "status": "actual",
-      "unit": "operations",
-      "node_id": "runways",
-      "as_of": "2024-12-31",
-      "source": "https://www.atl.com/about-atl/atl-factsheet/",
-      "visibility": "public"
-    },
-    {
-      "metric": "movements",
-      "label": "Aircraft operations",
-      "group": "Aircraft operations at ATL per year",
-      "value": 808000,
-      "status": "actual",
-      "unit": "operations",
-      "node_id": "runways",
-      "as_of": "2025-12-31",
-      "source": "https://aci.aero/2026/07/15/worlds-busiest-airports-atlanta-holds-asia-climbs-strong-demand-while-asia-pacific-growth-reshape-the-rankings/",
+      "unit": "thousand tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2018-12-31",
+      "source": "https://www.atl.com/media-center/press-releases/read?id=60107a856005f500191c69a4",
       "visibility": "public"
     },
     {
@@ -1479,39 +1517,387 @@
       "visibility": "public"
     },
     {
-      "metric": "scheduled_seats_2026",
-      "label": "Scheduled seats (OAG)",
-      "group": "2026 capacity and capital milestones",
-      "value": 63,
+      "metric": "movements",
+      "label": "Aircraft operations",
+      "group": "Aircraft operations at ATL per year",
+      "value": 970235,
       "status": "actual",
-      "unit": "million seats",
+      "unit": "operations",
+      "node_id": "runways",
+      "as_of": "2010-12-31",
+      "source": "https://www.atl.com/business-information/statistics/",
+      "visibility": "public"
+    },
+    {
+      "metric": "movements",
+      "label": "Aircraft operations",
+      "group": "Aircraft operations at ATL per year",
+      "value": 923996,
+      "status": "actual",
+      "unit": "operations",
+      "node_id": "runways",
+      "as_of": "2011-12-31",
+      "source": "https://www.atl.com/business-information/statistics/",
+      "visibility": "public"
+    },
+    {
+      "metric": "movements",
+      "label": "Aircraft operations",
+      "group": "Aircraft operations at ATL per year",
+      "value": 952767,
+      "status": "actual",
+      "unit": "operations",
+      "node_id": "runways",
+      "as_of": "2012-12-31",
+      "source": "https://www.atl.com/business-information/statistics/",
+      "visibility": "public"
+    },
+    {
+      "metric": "movements",
+      "label": "Aircraft operations",
+      "group": "Aircraft operations at ATL per year",
+      "value": 911074,
+      "status": "actual",
+      "unit": "operations",
+      "node_id": "runways",
+      "as_of": "2013-12-31",
+      "source": "https://www.atl.com/business-information/statistics/",
+      "visibility": "public"
+    },
+    {
+      "metric": "movements",
+      "label": "Aircraft operations",
+      "group": "Aircraft operations at ATL per year",
+      "value": 868359,
+      "status": "actual",
+      "unit": "operations",
+      "node_id": "runways",
+      "as_of": "2014-12-31",
+      "source": "https://www.atl.com/business-information/statistics/",
+      "visibility": "public"
+    },
+    {
+      "metric": "movements",
+      "label": "Aircraft operations",
+      "group": "Aircraft operations at ATL per year",
+      "value": 882497,
+      "status": "actual",
+      "unit": "operations",
+      "node_id": "runways",
+      "as_of": "2015-12-31",
+      "source": "https://www.atl.com/business-information/statistics/",
+      "visibility": "public"
+    },
+    {
+      "metric": "movements",
+      "label": "Aircraft operations",
+      "group": "Aircraft operations at ATL per year",
+      "value": 898356,
+      "status": "actual",
+      "unit": "operations",
+      "node_id": "runways",
+      "as_of": "2016-12-31",
+      "source": "https://www.atl.com/business-information/statistics/",
+      "visibility": "public"
+    },
+    {
+      "metric": "movements",
+      "label": "Aircraft operations",
+      "group": "Aircraft operations at ATL per year",
+      "value": 879560,
+      "status": "actual",
+      "unit": "operations",
+      "node_id": "runways",
+      "as_of": "2017-12-31",
+      "source": "https://www.atl.com/business-information/statistics/",
+      "visibility": "public"
+    },
+    {
+      "metric": "movements",
+      "label": "Aircraft operations",
+      "group": "Aircraft operations at ATL per year",
+      "value": 895682,
+      "status": "actual",
+      "unit": "operations",
+      "node_id": "runways",
+      "as_of": "2018-12-31",
+      "source": "https://www.atl.com/media-center/press-releases/read?id=60107a856005f500191c69a4",
+      "visibility": "public"
+    },
+    {
+      "metric": "movements",
+      "label": "Aircraft operations",
+      "group": "Aircraft operations at ATL per year",
+      "value": 904301,
+      "status": "actual",
+      "unit": "operations",
+      "node_id": "runways",
+      "as_of": "2019-12-31",
+      "source": "https://www.atl.com/about-atl/atl-factsheet/",
+      "visibility": "public"
+    },
+    {
+      "metric": "movements",
+      "label": "Aircraft operations",
+      "group": "Aircraft operations at ATL per year",
+      "value": 548016,
+      "status": "actual",
+      "unit": "operations",
+      "node_id": "runways",
+      "as_of": "2020-12-31",
+      "source": "https://www.atl.com/about-atl/atl-factsheet/",
+      "visibility": "public"
+    },
+    {
+      "metric": "movements",
+      "label": "Aircraft operations",
+      "group": "Aircraft operations at ATL per year",
+      "value": 707661,
+      "status": "actual",
+      "unit": "operations",
+      "node_id": "runways",
+      "as_of": "2021-12-31",
+      "source": "https://www.atl.com/about-atl/atl-factsheet/",
+      "visibility": "public"
+    },
+    {
+      "metric": "movements",
+      "label": "Aircraft operations",
+      "group": "Aircraft operations at ATL per year",
+      "value": 724145,
+      "status": "actual",
+      "unit": "operations",
+      "node_id": "runways",
+      "as_of": "2022-12-31",
+      "source": "https://www.atl.com/about-atl/atl-factsheet/",
+      "visibility": "public"
+    },
+    {
+      "metric": "movements",
+      "label": "Aircraft operations",
+      "group": "Aircraft operations at ATL per year",
+      "value": 775818,
+      "status": "actual",
+      "unit": "operations",
+      "node_id": "runways",
+      "as_of": "2023-12-31",
+      "source": "https://www.atl.com/about-atl/atl-factsheet/",
+      "visibility": "public"
+    },
+    {
+      "metric": "movements",
+      "label": "Aircraft operations",
+      "group": "Aircraft operations at ATL per year",
+      "value": 796224,
+      "status": "actual",
+      "unit": "operations",
+      "node_id": "runways",
+      "as_of": "2024-12-31",
+      "source": "https://www.atl.com/about-atl/atl-factsheet/",
+      "visibility": "public"
+    },
+    {
+      "metric": "movements",
+      "label": "Aircraft operations",
+      "group": "Aircraft operations at ATL per year",
+      "value": 808000,
+      "status": "actual",
+      "unit": "operations",
+      "node_id": "runways",
+      "as_of": "2025-12-31",
+      "source": "https://aci.aero/2026/07/15/worlds-busiest-airports-atlanta-holds-asia-climbs-strong-demand-while-asia-pacific-growth-reshape-the-rankings/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Passengers at ATL per year",
+      "value": 88,
+      "status": "actual",
+      "unit": "million",
       "node_id": "atl",
-      "as_of": "2026-12-02",
-      "source": "https://www.oag.com/blog/busiest-airports-2026-atlanta-pulls-clear",
+      "as_of": "2010-12-31",
+      "source": "https://www.atl.com/business-information/statistics/",
       "visibility": "public"
     },
     {
-      "metric": "atlnext_capex",
-      "label": "ATLNext capital program",
-      "group": "2026 capacity and capital milestones",
-      "value": 11.6,
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Passengers at ATL per year",
+      "value": 92.4,
       "status": "actual",
-      "unit": "billion USD",
-      "node_id": "plan-atlnext",
-      "as_of": "2026-05-01",
-      "source": "https://informedinfrastructure.com/post/expanding-concourse-d-at-hartsfield-jackson-atlanta-international-airport-a-blend-of-modular-and-traditional-construction-leads-to-an-ambitious-renovation",
+      "unit": "million",
+      "node_id": "atl",
+      "as_of": "2011-12-31",
+      "source": "https://www.atl.com/business-information/statistics/",
       "visibility": "public"
     },
     {
-      "metric": "faa_grant_2026",
-      "label": "2026 FAA AIG grant",
-      "group": "2026 capacity and capital milestones",
-      "value": 100,
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Passengers at ATL per year",
+      "value": 95,
       "status": "actual",
-      "unit": "million USD",
-      "node_id": "dept-finance",
-      "as_of": "2026-09-01",
-      "source": "https://www.faa.gov/newsroom/trumps-transportation-secretary-sean-p-duffy-invests-481-million-ahead-labor-day-weekend",
+      "unit": "million",
+      "node_id": "atl",
+      "as_of": "2012-12-31",
+      "source": "https://www.atl.com/business-information/statistics/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Passengers at ATL per year",
+      "value": 94.4,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "atl",
+      "as_of": "2013-12-31",
+      "source": "https://www.atl.com/business-information/statistics/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Passengers at ATL per year",
+      "value": 96.2,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "atl",
+      "as_of": "2014-12-31",
+      "source": "https://www.atl.com/business-information/statistics/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Passengers at ATL per year",
+      "value": 101.5,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "atl",
+      "as_of": "2015-12-31",
+      "source": "https://www.atl.com/business-information/statistics/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Passengers at ATL per year",
+      "value": 104.3,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "atl",
+      "as_of": "2016-12-31",
+      "source": "https://www.atl.com/business-information/statistics/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Passengers at ATL per year",
+      "value": 103.9,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "atl",
+      "as_of": "2017-12-31",
+      "source": "https://www.atl.com/business-information/statistics/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Passengers at ATL per year",
+      "value": 107.4,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "atl",
+      "as_of": "2018-12-31",
+      "source": "https://www.atl.com/media-center/press-releases/read?id=60107a856005f500191c69a4",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Passengers at ATL per year",
+      "value": 110.5,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "atl",
+      "as_of": "2019-12-31",
+      "source": "https://aci.aero/2026/07/15/worlds-busiest-airports-atlanta-holds-asia-climbs-strong-demand-while-asia-pacific-growth-reshape-the-rankings/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Passengers at ATL per year",
+      "value": 42.9,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "atl",
+      "as_of": "2020-12-31",
+      "source": "https://www.atl.com/about-atl/atl-factsheet/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Passengers at ATL per year",
+      "value": 75.7,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "atl",
+      "as_of": "2021-12-31",
+      "source": "https://www.atl.com/about-atl/atl-factsheet/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Passengers at ATL per year",
+      "value": 93.7,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "atl",
+      "as_of": "2022-12-31",
+      "source": "https://www.atl.com/about-atl/atl-factsheet/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Passengers at ATL per year",
+      "value": 104.7,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "atl",
+      "as_of": "2023-12-31",
+      "source": "https://www.atl.com/about-atl/atl-factsheet/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Passengers at ATL per year",
+      "value": 108.1,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "atl",
+      "as_of": "2024-12-31",
+      "source": "https://aci.aero/2026/07/15/worlds-busiest-airports-atlanta-holds-asia-climbs-strong-demand-while-asia-pacific-growth-reshape-the-rankings/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Passengers at ATL per year",
+      "value": 106.3,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "atl",
+      "as_of": "2025-12-31",
+      "source": "https://aci.aero/2026/07/15/worlds-busiest-airports-atlanta-holds-asia-climbs-strong-demand-while-asia-pacific-growth-reshape-the-rankings/",
       "visibility": "public"
     }
   ],
@@ -3159,7 +3545,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-25T23:30:41.730Z",
+  "built_at": "2026-12-26T13:16:17.182Z",
   "implications": [
     {
       "id": "imp-001",
@@ -3188,6 +3574,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "The $100M FAA grant directly offsets municipal bond pressure for runway, taxiway, and terminal reconstruction under ATLNext.",
+      "belief_delta": "Before this signal, ATLNext's $11.6B capital plan leaned heavily on municipal debt and airline charges; now winning a $100M FAA grant—the largest in the $481M rollout—directly lowers bond-issuance pressure.",
       "changes": [],
       "time_horizon": "0-12m",
       "confidence": "high",
@@ -3251,6 +3638,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Delta's five-year Shell SAF collaboration builds commercial blending and delivery logistics voluntarily, contrasting with Schiphol's mandate and Changi's passenger levy.",
+      "belief_delta": "Before this signal, US airport SAF progress appeared stalled without a European-style mandate; now Delta's five-year Shell Aviation agreement shows voluntary commercial blending and logistics can scale incrementally.",
       "changes": [],
       "time_horizon": "1-3y",
       "confidence": "medium",
@@ -3266,6 +3654,7 @@
       ],
       "direction": "threat",
       "impact_summary": "A 62% fuel-cost surge and 24% profit-outlook cut heighten Delta's focus on cost discipline and airport rate sensitivity at its Atlanta fortress hub.",
+      "belief_delta": "Before this signal, Delta's strong margins eased airline rate-base negotiations for ATLNext; now a 62 percent fuel-cost jump and 24 percent EPS cut sharpen Delta's sensitivity to airport charges at its fortress hub.",
       "changes": [],
       "time_horizon": "0-12m",
       "confidence": "high",
@@ -3282,6 +3671,7 @@
       ],
       "direction": "threat",
       "impact_summary": "A single nationwide FAA ATC communications failure can halt all ATL departures instantly, cascading across Delta's tightly banked network.",
+      "belief_delta": "Before this signal, ATL's five-runway resilience was viewed mostly through weather and staffing lenses; now a nationwide FAA ATC communications outage halting all departures exposes federal single-point-of-failure risk.",
       "changes": [],
       "time_horizon": "0-12m",
       "confidence": "high",
@@ -3298,6 +3688,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "A 5% YoY Thanksgiving surge to 4M+ travellers (364,000+ peak day) confirms resilient domestic demand even as full-year 2025 volume plateaued.",
+      "belief_delta": "Before this signal, plateauing annual volume suggested softening US leisure travel; now a 5 percent YoY Thanksgiving surge to 4M+ travellers (364,000+ peak day) shows peak domestic demand is still climbing.",
       "changes": [],
       "time_horizon": "0-12m",
       "confidence": "high",
@@ -3313,6 +3704,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Trimming underperforming international routes from ATL underscores the hub's dependence on Delta's network allocation decisions.",
+      "belief_delta": "Before this signal, Delta's 2026 international expansion pointed to steady long-haul additions at ATL; now cutting 10 international routes—including Atlanta to Vancouver and Kingstown—shows tighter profitability discipline.",
       "changes": [],
       "time_horizon": "0-12m",
       "confidence": "medium",
@@ -3507,6 +3899,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "AA+ credit ratings on Series 2026 GARBs and Green Bonds lock in low-cost municipal financing for ATLNext's $11.6B capital pipeline.",
+      "belief_delta": "Before this signal, rising interest rates and hub-maturity concerns threatened ATLNext financing spreads; now KBRA's AA+ rating on Series 2026 GARBs and Green Bonds locks in low-cost capital for live-hub builds.",
       "changes": [],
       "time_horizon": "1-3y",
       "confidence": "high",
@@ -3523,6 +3916,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Delaying Atlanta–Riyadh to March 2027 due to regional missile attacks defers ATL's flagship Middle East expansion and widebody utilization.",
+      "belief_delta": "Before this signal, Atlanta–Riyadh was set to anchor ATL's October 2026 Middle East expansion; now missile attacks delaying the A350-900 launch to March 2027 show geopolitical shocks can stall ATL's long-haul growth.",
       "changes": [],
       "time_horizon": "0-12m",
       "confidence": "high",
@@ -3539,6 +3933,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Retaining #1 worldwide in 2026 scheduled seats (63.0M) confirms ATL's unmatched domestic hub density, though flat YoY growth signals maturity.",
+      "belief_delta": "Before this signal, ATL's 2025 passenger dip raised doubts about its global ranking; now OAG confirming #1 worldwide with 63.0M scheduled seats proves domestic hub density holds, even as flat YoY growth signals maturity.",
       "changes": [],
       "time_horizon": "0-12m",
       "confidence": "high",
@@ -3556,6 +3951,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Delta's 79M-gallon fuel savings and launch of the Georgia SAF Coalition build a local forestry-to-SAF ecosystem anchored at ATL.",
+      "belief_delta": "Before this signal, ATL lacked a regional SAF feedstock initiative; now Delta's 79M-gallon fuel savings and launch of the Georgia SAF Coalition anchor a local forestry-to-SAF supply strategy around Atlanta.",
       "changes": [],
       "time_horizon": "1-3y",
       "confidence": "high",
@@ -3572,6 +3968,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Year-end 5.6M passenger demand stresses checkpoints and parking decks while validating ATLNext's landside and APM capacity investments.",
+      "belief_delta": "Before this signal, 2025's slight full-year traffic dip raised questions about peak holiday throughput pressure; now a 5.6M Christmas/New Year's wave near 335,000+ daily flyers confirms peak infrastructure stress remains intense.",
       "changes": [],
       "time_horizon": "0-12m",
       "confidence": "high",
@@ -3588,6 +3985,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Phasing out aging Boeing 757s for larger-gauge A321neo/737 MAX aircraft aligns directly with ATL's wider Concourse D gate geometry.",
+      "belief_delta": "Before this signal, Delta's aging Boeing 757 fleet kept legacy narrowbody gate requirements in place; now retiring 757s off 29 routes for A321neo and 737 MAX aircraft directly validates ATL's wider Concourse D geometry.",
       "changes": [],
       "time_horizon": "1-3y",
       "confidence": "high",
@@ -3601,7 +3999,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:us-atlanta-atl",
-    "checked_at": "2026-12-25T23:30:41.611Z",
+    "checked_at": "2026-12-26T13:16:17.016Z",
     "gaps": [
       {
         "kind": "unreviewed_hypothesis_challenge",
@@ -3672,20 +4070,14 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "passengers",
-        "message": "Measure 'Travellers' (passengers) is stale (> 14 days since 2025-12-31)."
+        "entity_id": "atlnext_capex",
+        "message": "Measure 'ATLNext capital program' (atlnext_capex) is stale (> 14 days since 2026-05-01)."
       },
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "movements",
-        "message": "Measure 'Aircraft operations' (movements) is stale (> 14 days since 2025-12-31)."
-      },
-      {
-        "kind": "stale_measure",
-        "severity": "medium",
-        "entity_id": "cargo",
-        "message": "Measure 'Air cargo' (cargo) is stale (> 14 days since 2025-12-31)."
+        "entity_id": "faa_grant_2026",
+        "message": "Measure '2026 FAA AIG grant' (faa_grant_2026) is stale (> 14 days since 2026-09-01)."
       },
       {
         "kind": "stale_measure",
@@ -3696,14 +4088,20 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "atlnext_capex",
-        "message": "Measure 'ATLNext capital program' (atlnext_capex) is stale (> 14 days since 2026-05-01)."
+        "entity_id": "cargo",
+        "message": "Measure 'Air cargo' (cargo) is stale (> 14 days since 2025-12-31)."
       },
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "faa_grant_2026",
-        "message": "Measure '2026 FAA AIG grant' (faa_grant_2026) is stale (> 14 days since 2026-09-01)."
+        "entity_id": "movements",
+        "message": "Measure 'Aircraft operations' (movements) is stale (> 14 days since 2025-12-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "passengers",
+        "message": "Measure 'Travellers' (passengers) is stale (> 14 days since 2025-12-31)."
       }
     ]
   },
@@ -3755,6 +4153,38 @@
             "url": "https://blog.robotiq.com/bid/72662/New-Collaborative-Robot-APAS-assistant-from-BOSCH",
             "title": "New Collaborative Robot APAS assistant from BOSCH"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2020,
+          "statement": "Researchers are developing new prosthetic skins and limbs that restore not just movement, but touch as well.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Touch-Sensitive Materials",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-291"
+        },
+        {
+          "year": 2021,
+          "statement": "Touch-Sensitive Materials",
+          "verdict": "persisted",
+          "about": {
+            "title": "Touch-Sensitive Materials",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-225"
+        },
+        {
+          "year": 2022,
+          "statement": "China’s Southeast University developed a material that can respond to pressure or stretching, through liquid metal circuits and liquid crystal elastomers.",
+          "verdict": "faded",
+          "about": {
+            "title": "Touch-Sensitive Materials",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-259"
         }
       ]
     },
@@ -4683,6 +5113,18 @@
             "title": "The Future Is Now"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2018,
+          "statement": "Self-Healing System Technology: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Self-Healing System Technology",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-020"
+        }
       ]
     },
     "tech:containerized-solar-mini-grid-systems-f18a0bc1-72e0-4a50-b1fe-fd0f3e56953a": {
@@ -4727,6 +5169,28 @@
             "url": "http://www.pv-magazine.com/2017/10/26/redavia-completes-solar-minigrids-in-tanzania/",
             "title": "Redavia completes solar minigrids in Tanzania"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2012,
+          "statement": "Village-scale DC grids provide power for lighting and cell phones.",
+          "verdict": null,
+          "about": {
+            "title": "Solar Microgrids",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2012-001"
+        },
+        {
+          "year": 2012,
+          "statement": "Solar microgrids expand to another 40 Indian villages in 2012 (Mera Gao).",
+          "verdict": "hit",
+          "about": {
+            "title": "Solar Microgrids",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2012-001"
         }
       ]
     },
@@ -4879,6 +5343,48 @@
             "url": "https://www.paymentsjournal.com/pointpredictive-launches-synthetic-id-alert-stop-growing-fraud-concern-lenders/",
             "title": "PointPredictive launches Synthetic ID Alert to stop growing fraud concern for lenders"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "JPMorgan Chase spent $100 million to develop anti-fraud systems for consumer payments, which has paid off—its AI systems reduced fraud by 14% from 2017 to 2021.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Mitigating Fraud",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-313"
+        },
+        {
+          "year": 2024,
+          "statement": "Financial institutions are increasingly utilizing AI to detect and reduce fraud.",
+          "verdict": null,
+          "about": {
+            "title": "Mitigating Fraud",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-091"
+        },
+        {
+          "year": 2025,
+          "statement": "The battle against financial fraud has entered a new era, with AI emerging as both protector and threat.",
+          "verdict": null,
+          "about": {
+            "title": "Mitigating Fraud",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-104"
+        },
+        {
+          "year": 2025,
+          "statement": "Fraud mitigation in insurance is evolving rapidly, with AI and machine learning at the forefront.",
+          "verdict": null,
+          "about": {
+            "title": "Fraud Mitigation",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-587"
         }
       ]
     },
@@ -5042,9 +5548,9 @@
         "caption": "The vehicle navigates without human intervention, though bad weather and unpredictable edge cases remain hard."
       },
       "description": [
-        "Autonomous vehicles utilize a suite of sensors (radar, LiDAR, cameras) and sophisticated AI software to navigate without human intervention. Sensor data is fused to create an environmental model, enabling machine learning algorithms to detect objects, predict their behavior, and plan driving maneuvers. Different manufacturers employ varied strategies, with some focusing on vision-based systems and others on multi-sensor approaches combined with detailed mapping for geofenced operations.",
-        "The technology aims to enhance safety by reducing human error and unlock new mobility services like robotaxis and autonomous delivery. Current deployments are primarily in controlled or geofenced areas, such as commercial robotaxi services in specific urban locations and pilot programs for long-haul trucking and operations in confined industrial sites. Regulatory frameworks are gradually adapting to permit testing and limited commercial use, addressing safety and liability concerns.",
-        "Despite progress, widespread adoption faces obstacles. Handling unpredictable edge cases, adverse weather conditions, and complex interactions with other road users remains challenging. Public trust, the cost of sensor and computing hardware, map maintenance, and clear insurance policies are also significant considerations. Broader implementation is expected to occur first in constrained environments before expanding to general passenger transport."
+        "Autonomous vehicles integrate multi-modal sensing—cameras, radar, and often LiDAR—with real-time perception, prediction, and motion-planning software to drive safely in complex traffic environments. Capabilities are categorized from driver-assistance (SAE Level 2) to fully driverless operation within defined areas (Level 4) or everywhere (Level 5).",
+        "Commercial driverless robotaxi services now complete hundreds of thousands of paid weekly trips in several cities, alongside growing deployments in highway freight, mining haulage, last-mile delivery pods, and campus or resort shuttles.",
+        "Broad geographic expansion remains constrained by long-tail traffic edge cases, adverse weather sensing, regulatory fragmentation across jurisdictions, infrastructure mapping, and the capital cost of fleet operations."
       ],
       "history": [
         {
@@ -5327,6 +5833,78 @@
             "url": "https://www.biometricupdate.com/202303/rebounding-air-passenger-numbers-drive-biometric-gate-and-digital-id-app-expansions",
             "title": "Rebounding air passenger numbers drive biometric gate and digital ID app expansions"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 1997,
+          "statement": "Biometrics: innovation trigger",
+          "verdict": null,
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-1997-002"
+        },
+        {
+          "year": 1998,
+          "statement": "Biometrics: innovation trigger",
+          "verdict": null,
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-1998-003"
+        },
+        {
+          "year": 1999,
+          "statement": "Biometrics: innovation trigger, plateau in 2-5 years",
+          "verdict": "miss",
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-1999-006"
+        },
+        {
+          "year": 2000,
+          "statement": "Biometrics: innovation trigger, plateau in 2-5 years",
+          "verdict": "miss",
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2000-005"
+        },
+        {
+          "year": 2001,
+          "statement": "Personal digital assistants (PDAs) and cell phones are becoming our portal to the world, our transaction devices, our ID and maybe one day our passport.",
+          "verdict": null,
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2001-005"
+        },
+        {
+          "year": 2001,
+          "statement": "Consumers with PDAs and cell phones are likely to use biometrics in two to three years (Visionics, a face recognition company).",
+          "verdict": "miss",
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2001-002"
+        },
+        {
+          "year": 2002,
+          "statement": "Biometrics: peak, plateau in 5-10 years",
+          "verdict": "partial",
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2002-006"
         }
       ]
     },
@@ -5740,6 +6318,18 @@
             "url": "https://www.cnnbrasil.com.br/infra/white-martins-lanca-primeira-planta-de-hidrogenio-verde-do-sudeste/",
             "title": "White Martins lança primeira planta de hidrogênio verde do Sudeste"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Hydrogen has always been an intriguing possible replacement for fossil fuels.",
+          "verdict": "miss",
+          "about": {
+            "title": "Green hydrogen",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2021-006"
         }
       ]
     },
@@ -6535,5 +7125,43 @@
         }
       ]
     }
-  }
+  },
+  "compare_family": "Airports",
+  "compare_peers": [
+    {
+      "slug": "netherlands-schiphol",
+      "name": "Royal Schiphol Group",
+      "country": "Netherlands",
+      "href": "/compare/us-atlanta-atl/netherlands-schiphol",
+      "brief_href": "/compare/us-atlanta-atl/netherlands-schiphol/brief"
+    },
+    {
+      "slug": "germany-frankfurt",
+      "name": "Frankfurt Airport (Fraport AG)",
+      "country": "Germany",
+      "href": "/compare/us-atlanta-atl/germany-frankfurt",
+      "brief_href": "/compare/us-atlanta-atl/germany-frankfurt/brief"
+    },
+    {
+      "slug": "france-paris-cdg",
+      "name": "Paris-Charles de Gaulle Airport (Groupe ADP)",
+      "country": "France",
+      "href": "/compare/us-atlanta-atl/france-paris-cdg",
+      "brief_href": "/compare/us-atlanta-atl/france-paris-cdg/brief"
+    },
+    {
+      "slug": "singapore-changi",
+      "name": "Changi Airport Group",
+      "country": "Singapore",
+      "href": "/compare/us-atlanta-atl/singapore-changi",
+      "brief_href": "/compare/us-atlanta-atl/singapore-changi/brief"
+    },
+    {
+      "slug": "uae-dubai-airports",
+      "name": "Dubai Airports",
+      "country": "United Arab Emirates",
+      "href": "/compare/us-atlanta-atl/uae-dubai-airports",
+      "brief_href": "/compare/us-atlanta-atl/uae-dubai-airports/brief"
+    }
+  ]
 }
