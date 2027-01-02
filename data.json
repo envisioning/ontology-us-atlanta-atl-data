@@ -1061,7 +1061,253 @@
         "source": "public_pages"
       }
     ],
-    "links": []
+    "links": [
+      {
+        "to": "city-atlanta",
+        "kind": "owned_by",
+        "from": "atl"
+      },
+      {
+        "to": "city-atlanta",
+        "kind": "owned_by",
+        "from": "doa"
+      },
+      {
+        "to": "cus-travellers",
+        "kind": "serves",
+        "from": "off-domestic-hub"
+      },
+      {
+        "to": "pro-turnaround",
+        "kind": "made_with",
+        "from": "off-domestic-hub"
+      },
+      {
+        "to": "runways",
+        "kind": "uses",
+        "from": "off-domestic-hub"
+      },
+      {
+        "to": "baggage",
+        "kind": "uses",
+        "from": "off-domestic-hub"
+      },
+      {
+        "to": "cus-travellers",
+        "kind": "serves",
+        "from": "off-international"
+      },
+      {
+        "to": "terminals",
+        "kind": "uses",
+        "from": "off-international"
+      },
+      {
+        "to": "doa",
+        "kind": "offered_by",
+        "from": "off-aeronautical"
+      },
+      {
+        "to": "dept-finance",
+        "kind": "delivers_with",
+        "from": "off-aeronautical"
+      },
+      {
+        "to": "cus-delta",
+        "kind": "serves",
+        "from": "off-aeronautical"
+      },
+      {
+        "to": "cus-airlines",
+        "kind": "serves",
+        "from": "off-aeronautical"
+      },
+      {
+        "to": "runways",
+        "kind": "uses",
+        "from": "off-aeronautical"
+      },
+      {
+        "to": "cus-cargo",
+        "kind": "serves",
+        "from": "off-cargo"
+      },
+      {
+        "to": "dept-commercial",
+        "kind": "offered_by",
+        "from": "off-commercial"
+      },
+      {
+        "to": "south-deck",
+        "kind": "uses",
+        "from": "off-commercial"
+      },
+      {
+        "to": "cus-travellers",
+        "kind": "serves",
+        "from": "off-commercial"
+      },
+      {
+        "to": "cus-travellers",
+        "kind": "serves",
+        "from": "ch-marta"
+      },
+      {
+        "to": "cus-travellers",
+        "kind": "serves",
+        "from": "ch-road"
+      },
+      {
+        "to": "south-deck",
+        "kind": "uses",
+        "from": "ch-road"
+      },
+      {
+        "to": "cus-travellers",
+        "kind": "serves",
+        "from": "ch-biometrics"
+      },
+      {
+        "to": "tsa",
+        "kind": "constrained_by",
+        "from": "ch-biometrics"
+      },
+      {
+        "to": "atl",
+        "kind": "regulates",
+        "from": "faa"
+      },
+      {
+        "to": "pro-capex",
+        "kind": "funds",
+        "from": "faa"
+      },
+      {
+        "to": "runways",
+        "kind": "uses",
+        "from": "cap-airfield"
+      },
+      {
+        "to": "dept-operations",
+        "kind": "performed_by",
+        "from": "cap-airfield"
+      },
+      {
+        "to": "concourse-d",
+        "kind": "uses",
+        "from": "cap-modular"
+      },
+      {
+        "to": "dept-atlnext",
+        "kind": "performed_by",
+        "from": "cap-modular"
+      },
+      {
+        "to": "tsa",
+        "kind": "constrained_by",
+        "from": "cap-biometrics"
+      },
+      {
+        "to": "pro-irops",
+        "kind": "made_with",
+        "from": "cap-resilience"
+      },
+      {
+        "to": "plane-train",
+        "kind": "uses",
+        "from": "cap-clean"
+      },
+      {
+        "to": "ctx-saf-policy",
+        "kind": "constrained_by",
+        "from": "cap-clean"
+      },
+      {
+        "to": "runways",
+        "kind": "uses",
+        "from": "pro-turnaround"
+      },
+      {
+        "to": "dept-operations",
+        "kind": "performed_by",
+        "from": "pro-turnaround"
+      },
+      {
+        "to": "tsa",
+        "kind": "delivers_with",
+        "from": "pro-security"
+      },
+      {
+        "to": "cap-biometrics",
+        "kind": "made_with",
+        "from": "pro-security"
+      },
+      {
+        "to": "dept-atlnext",
+        "kind": "performed_by",
+        "from": "pro-capex"
+      },
+      {
+        "to": "jv-contractors",
+        "kind": "delivers_with",
+        "from": "pro-capex"
+      },
+      {
+        "to": "jv-contractors",
+        "kind": "delivers_with",
+        "from": "plane-train"
+      },
+      {
+        "to": "ctx-saf-policy",
+        "kind": "constrained_by",
+        "from": "plan-saf"
+      },
+      {
+        "to": "cap-resilience",
+        "kind": "affects",
+        "from": "ctx-atc"
+      },
+      {
+        "to": "pro-irops",
+        "kind": "affects",
+        "from": "ctx-atc"
+      },
+      {
+        "to": "pro-capex",
+        "kind": "affects",
+        "from": "ctx-federal-funding"
+      },
+      {
+        "to": "pro-security",
+        "kind": "affects",
+        "from": "ctx-federal-funding"
+      },
+      {
+        "to": "workers",
+        "kind": "affects",
+        "from": "ctx-federal-funding"
+      },
+      {
+        "to": "cus-delta",
+        "kind": "affects",
+        "from": "ctx-fuel-margins"
+      },
+      {
+        "to": "off-international",
+        "kind": "affects",
+        "from": "ctx-fuel-margins"
+      },
+      {
+        "to": "dept-atlnext",
+        "kind": "delivers_with",
+        "from": "plan-atlnext"
+      },
+      {
+        "to": "power",
+        "kind": "uses",
+        "from": "plan-atlnext"
+      }
+    ]
   },
   "doc_links": [],
   "starlings_live": null,
@@ -3537,7 +3783,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-30T23:08:01.104Z",
+  "built_at": "2027-01-01T13:20:45.777Z",
   "implications": [
     {
       "id": "imp-001",
@@ -4015,7 +4261,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:us-atlanta-atl",
-    "checked_at": "2026-12-30T23:08:01.047Z",
+    "checked_at": "2027-01-01T13:20:45.724Z",
     "gaps": [
       {
         "kind": "unreviewed_hypothesis_challenge",
@@ -4659,12 +4905,12 @@
         },
         {
           "level": 3,
-          "reached_on": "2006-09-10",
-          "event": "MIT SENSEable City Lab shows Real Time Rome at the Venice Biennale: live data from cell phones and GPS on buses and taxis mapped onto the city to show how Rome works in real time.",
+          "reached_on": "2004",
+          "event": "Kyoto University researchers linked a vision sensor network on a Kyoto Station platform to a 3D virtual station built on their FreeWalk simulator, so that virtual figures followed the movements of real passengers.",
           "confidence": "medium",
           "source": {
-            "url": "https://news.mit.edu/2006/realtime-rome",
-            "title": "Real Time Rome"
+            "url": "https://langrid.github.io/crest-digitalcity/research/kyotosta/index.html",
+            "title": "Digital City project research page on trans-space communication at Kyoto Station (citing Transcendent Communication, CHI 2004)"
           }
         },
         {
@@ -6222,6 +6468,48 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Electric taxiing takes two main forms. In one, a tractor without a towbar carries the aircraft's nose wheel while the pilot steers from the cockpit. In the other, electric motors in the aircraft's wheels drive it, powered by the auxiliary power unit in the tail.",
         "Both replace taxiing on the main engines, which burn fuel inefficiently at low power, and they reduce emissions and noise around the gates. Wheel motors have a built-in drawback: they add weight to the aircraft."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1944-09-25",
+          "event": "Otto Dever of Burbank filed a patent for an electric motor wheel for aircraft, which could also drive the plane after landing without its engines.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US2430163",
+            "title": "US2430163A - Motor wheel"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2005-06",
+          "event": "Boeing Phantom Works and Chorus Motors fitted an electric nose-wheel drive to an Air Canada 767 and tested it in ground manoeuvres.",
+          "confidence": "high",
+          "source": {
+            "url": "https://boeing.mediaroom.com/2005-08-01-Boeing-Demonstrates-New-Technology-for-Moving-Airplanes-on-the-Ground",
+            "title": "Boeing Demonstrates New Technology for Moving Airplanes on the Ground"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2011-06-30",
+          "event": "DLR, Airbus and Lufthansa Technik taxied DLR's A320 research aircraft in Hamburg using a fuel-cell-powered electric nose wheel.",
+          "confidence": "high",
+          "source": {
+            "url": "https://spacemart.com/dlr-airbus-a320-atra-taxis-using-fuel-cell-powered-nose-wheel-for-the-first-time-999/",
+            "title": "DLR Airbus A320 ATRA taxis using fuel cell powered nose wheel for the first time"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2014-10-22",
+          "event": "TaxiBot received certification for dispatch towing of Boeing 737 aircraft from European and Israeli aviation authorities.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.aviationpros.com/gse/press-release/12012487/tld-taxibot-receives-easa-certification-for-use-with-737-aircraft",
+            "title": "TaxiBot Receives EASA Certification For Use With 737 Aircraft"
+          }
+        }
       ]
     },
     "tech:sustainable-aviation-fuel-c7258bd8-c8a7-4973-9122-a90b6d498155": {
@@ -6231,6 +6519,78 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction.",
         "One route to sustainable aviation fuel, called HEFA, treats waste oils and fats with hydrogen. The power-to-liquid route instead combines hydrogen made with renewable power and captured carbon dioxide to form a synthetic fuel, often called e-SAF. Either product is mixed with fossil kerosene before use.",
         "The fuel cuts lifecycle emissions, counted from raw material to flight, without new engines. The route based on waste oils and fats is limited by how much of that waste exists."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1980",
+          "event": "Brazilian chemical engineer Expedito Parente patented his biodiesel and biokerosene inventions, applying plant-derived fuel to aviation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.aviationpros.com/home/news/10384162/bio-jet-fuel-is-being-tested-biofuel-revolution-reaches-airline-industry",
+            "title": "Bio-jet fuel is being tested; Biofuel Revolution Reaches Airline Industry"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1983",
+          "event": "Biokerosene from Expedito Parente's work was tested on a flight of about 1,000 kilometres in a Brazilian-made aircraft.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.aviationpros.com/home/news/10384162/bio-jet-fuel-is-being-tested-biofuel-revolution-reaches-airline-industry",
+            "title": "Bio-jet fuel is being tested; Biofuel Revolution Reaches Airline Industry"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2008-12-08",
+          "event": "Ahead of Continental's trial flight, Flightglobal reported that laboratory and ground-based jet engine performance tests of the biofuel had been carried out.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.flightglobal.com/continental-fixes-date-for-biofuel-737-trial-flight/84282.article",
+            "title": "Continental fixes date for biofuel 737 trial flight"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2008-12-30",
+          "event": "Air New Zealand flew a Boeing 747-400 for two hours with one engine running on a 50-50 blend of jatropha-based fuel and standard jet fuel.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.flightglobal.com/air-new-zealand-touts-positive-results-in-biofuel-testing/86677.article",
+            "title": null
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2011-06-29",
+          "event": "KLM carried 171 paying-route passengers from Amsterdam to Paris on a Boeing 737-800 fuelled partly with biokerosene.",
+          "confidence": "high",
+          "source": {
+            "url": "https://flightglobal.com/klm-operates-first-scheduled-biofuel-flight-from-amsterdam/100972.article",
+            "title": null
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2011-07-01",
+          "event": "ASTM approved a revision of its D7566 jet fuel standard that allows up to 50% fuel made from hydroprocessed plant oils and animal fats (HEFA) in commercial jet fuel.",
+          "confidence": "high",
+          "source": {
+            "url": "https://eponline.com/articles/2011/07/05/aviation-fuels-can-now-include-bioderived-constituents.aspx",
+            "title": "Aviation Fuels Can Now Include Bioderived Constituents"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-10-22",
+          "event": "EASA's first ReFuelEU report showed that 25 fuel suppliers provided sustainable aviation fuel to 33 EU airports in 2024.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/easa-publishes-report-sustainable-aviation-fuel-scale-progress",
+            "title": null
+          }
+        }
       ]
     },
     "tech:trajectory-based-air-traffic-management-ffa240b6-872d-4e03-881e-e6f2a889d297": {
@@ -6240,93 +6600,57 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Trajectory-based operations describe each flight as a path in latitude, longitude, altitude and time. The path is set before departure and updated as conditions change. Airline, aircraft and controllers share it. Through a datalink, the flight computer sends the aircraft's own predicted route to ground systems.",
         "The aim is to let controllers plan ahead from where aircraft are predicted to be, instead of correcting late. Planning of that kind can raise airspace capacity and cut fuel burn."
-      ]
-    },
-    "tech:worker-safety-monitoring-systems-1fde17ab-bed4-47d6-ba13-dd0ff1d249b2": {
-      "level": 8,
-      "explainer": "worker-safety-monitoring-systems",
-      "explainer_text": {
-        "headline": "Machine learning reads live camera and sensor data and alerts supervisors to workplace hazards.",
-        "caption": "Teams can act on near misses and risks before injuries occur, instead of only reacting afterwards."
-      },
-      "description": [
-        "It works in real use.",
-        "No record yet: Barriers, Adoption, Fiction, Dependencies.",
-        "Computer vision software reads the camera feeds and flags missing helmets or vests and people entering restricted zones. Wearable devices track each worker's location and body signals. Environmental sensors measure air quality, noise and hazardous gases. A central platform uses machine learning to find patterns, predict incidents and alert supervisors.",
-        "The aim is to act on near misses and risks before anyone gets hurt, instead of only reacting after an injury. Unlike occasional safety checks, the monitoring runs continuously."
       ],
       "history": [
         {
-          "level": 2,
-          "reached_on": "1985-05-02",
-          "event": "Robotic Vision Systems filed a patent for a camera-based system that detects a person entering a robot work cell and cuts power to protect them. The patent reports no experiment.",
+          "level": 1,
+          "reached_on": "1972",
+          "event": "H. Erzberger and T. Pecsvaradi proposed describing an aircraft trajectory in four dimensions: three space coordinates plus elapsed time.",
           "confidence": "medium",
           "source": {
-            "url": "https://patents.google.com/patent/US4652205A/en",
-            "title": "US4652205A - Robot cell safety system"
+            "url": "https://patents.google.com/patent/US7650232",
+            "title": "US7650232B1 - Trajectory specification for high capacity air traffic control"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1974-08-01",
+          "event": "A US Department of Transportation study described strategic air traffic control, in which a central authority assigns each participating aircraft a conflict-free four-dimensional route-time profile.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://rosap.ntl.bts.gov/view/dot/10919",
+            "title": "Strategic Control Algorithm Development: Volume 1. Summary"
           }
         },
         {
           "level": 3,
-          "reached_on": "2007",
-          "event": "Teizer, Lao and Sofer reported experiments with Ultra Wide Band real-time location sensing for active work zone safety and resource tracking on construction sites.",
-          "confidence": "low",
+          "reached_on": "1990-05",
+          "event": "Researchers reported tests of a ground-based 4D guidance program that helped controllers hold the predicted landing sequence to better than 10 seconds for each arrival.",
+          "confidence": "medium",
           "source": {
-            "url": "https://www.iaarc.org/publications/proceedings_of_the_24th_isarc/rapid_automated_monitoring_of_construction_site_activities_using_ultrawide_band.html",
-            "title": "Rapid Automated Monitoring of Construction Site Activities Using Ultra-Wide Band"
+            "url": "https://www.cambridge.org/core/journals/journal-of-navigation/article/groundbased-4d-guidance-of-flights-in-strong-winds/354F3CEC9FCE89393370F33E12C4CAC5",
+            "title": "Ground-based 4D guidance of flights in strong winds"
           }
         },
         {
           "level": 5,
-          "reached_on": "2008",
-          "event": "Chae and Yoshida reported a prototype support system with active RFID tags to prevent collisions between heavy equipment and workers, with tag data collected on a construction site.",
+          "reached_on": "1995",
+          "event": "The PHARE programme demonstrated a system with controller tools, a live aircraft, 4D flight management systems and an air-ground datalink to negotiate conflict-free trajectories.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.iaarc.org/publications/proceedings_of_the_25th_isarc/a_study_of_safety_management_using_working_area_information_on_construction_site.html",
-            "title": "A Study of Safety Management Using Working Area Information on Construction Site"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2013",
-          "event": "The EU i-Protect project field-tested six prototypes of a sensor-equipped protective system for firefighters, chemical rescuers and mine rescuers in simulated rescue activities.",
-          "confidence": "high",
-          "source": {
-            "url": "https://cordis.europa.eu/project/id/229275/reporting",
-            "title": "Final Report Summary - I-PROTECT (Intelligent PPE system for personnel in high risk and complex environments)"
+            "url": "https://www.eurocontrol.int/phare/public/standard_page/PD1.html",
+            "title": "PHARE Demonstration 1"
           }
         },
         {
           "level": 7,
-          "reached_on": "2016-11-09",
-          "event": "Skanska USA expanded its pilot of Smartvid.io image and video analytics (safety, quality, productivity) on real construction sites after earlier pilot results.",
-          "confidence": "medium",
+          "reached_on": "2006-08-17",
+          "event": "Boeing and NASA trialled Tailored Arrivals at San Francisco on 17 United Airlines 777 flights, using datalink to set a four-dimensional flight profile.",
+          "confidence": "high",
           "source": {
-            "url": "https://www.constructiondive.com/news/skanska-usa-smartvidio-partner-to-bring-machine-learning-to-field-data-an/430080",
-            "title": "Skanska USA, Smartvid.io partner to bring machine learning to field data"
+            "url": "https://boeing.mediaroom.com/2006-10-02-Boeing-NASA-Trials-of-Advanced-ATM-Concept-Show-Significant-Fuel-Savings",
+            "title": "Boeing, NASA Trials of Advanced ATM Concept Show Significant Fuel Savings"
           }
-        },
-        {
-          "level": 8,
-          "reached_on": "2017-05-24",
-          "event": "Triax Technologies launched Spot-r, a commercial system of worker-worn sensors, a site network and software that alerts safety staff to slips, trips and falls on construction sites.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.einpresswire.com/article/382699420/triax-technologies-launches-iot-based-wearable-system-to-increase-safety-visibility-in-construction",
-            "title": null
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "Companies must prioritize technology that ensures a safer working environment.",
-          "verdict": "faded",
-          "about": {
-            "title": "Technology-Assisted Workplace Safety",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-585"
         }
       ]
     },
@@ -6475,6 +6799,94 @@
             "relation": "broader"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-658"
+        }
+      ]
+    },
+    "tech:worker-safety-monitoring-systems-1fde17ab-bed4-47d6-ba13-dd0ff1d249b2": {
+      "level": 8,
+      "explainer": "worker-safety-monitoring-systems",
+      "explainer_text": {
+        "headline": "Machine learning reads live camera and sensor data and alerts supervisors to workplace hazards.",
+        "caption": "Teams can act on near misses and risks before injuries occur, instead of only reacting afterwards."
+      },
+      "description": [
+        "It works in real use.",
+        "No record yet: Barriers, Adoption, Fiction, Dependencies.",
+        "Computer vision software reads the camera feeds and flags missing helmets or vests and people entering restricted zones. Wearable devices track each worker's location and body signals. Environmental sensors measure air quality, noise and hazardous gases. A central platform uses machine learning to find patterns, predict incidents and alert supervisors.",
+        "The aim is to act on near misses and risks before anyone gets hurt, instead of only reacting after an injury. Unlike occasional safety checks, the monitoring runs continuously."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1985-05-02",
+          "event": "Robotic Vision Systems filed a patent for a camera-based system that detects a person entering a robot work cell and cuts power to protect them. The patent reports no experiment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US4652205A/en",
+            "title": "US4652205A - Robot cell safety system"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1998",
+          "event": "D. Hession-Kunz and Todd Ruff presented tests of radio-frequency identification (RFID) systems, and then a custom RFID system, to reduce collisions between mine haulage equipment and workers on foot.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://stacks.cdc.gov/view/cdc/220519",
+            "title": "Application of Radio-Frequency Identification Systems to Collision Avoidance in Metal/Nonmetal Mines"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2008",
+          "event": "Chae and Yoshida reported a prototype support system with active RFID tags to prevent collisions between heavy equipment and workers, with tag data collected on a construction site.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.iaarc.org/publications/proceedings_of_the_25th_isarc/a_study_of_safety_management_using_working_area_information_on_construction_site.html",
+            "title": "A Study of Safety Management Using Working Area Information on Construction Site"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2013",
+          "event": "The EU i-Protect project field-tested six prototypes of a sensor-equipped protective system for firefighters, chemical rescuers and mine rescuers in simulated rescue activities.",
+          "confidence": "high",
+          "source": {
+            "url": "https://cordis.europa.eu/project/id/229275/reporting",
+            "title": "Final Report Summary - I-PROTECT (Intelligent PPE system for personnel in high risk and complex environments)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2016-11-09",
+          "event": "Skanska USA expanded its pilot of Smartvid.io image and video analytics (safety, quality, productivity) on real construction sites after earlier pilot results.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.constructiondive.com/news/skanska-usa-smartvidio-partner-to-bring-machine-learning-to-field-data-an/430080",
+            "title": "Skanska USA, Smartvid.io partner to bring machine learning to field data"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2017-05-24",
+          "event": "Triax Technologies launched Spot-r, a commercial system of worker-worn sensors, a site network and software that alerts safety staff to slips, trips and falls on construction sites.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.einpresswire.com/article/382699420/triax-technologies-launches-iot-based-wearable-system-to-increase-safety-visibility-in-construction",
+            "title": null
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Companies must prioritize technology that ensures a safer working environment.",
+          "verdict": "faded",
+          "about": {
+            "title": "Technology-Assisted Workplace Safety",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-585"
         }
       ]
     }
